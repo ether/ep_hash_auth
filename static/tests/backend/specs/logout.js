@@ -29,7 +29,7 @@ describe('ep_hash_auth /logout endpoint', function () {
   let session;
   let agent;
 
-  // eslint-disable-next-line mocha/no-synchronous-tests
+
   before(async function () {
     delete require.cache[require.resolve(pluginPath)];
     plugin = require(pluginPath);
